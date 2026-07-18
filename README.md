@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Iris Flower Classification Banner" width="100%">
+  <img src="Iris_Flower_Classification/assets/banner.png" alt="Iris Flower Classification Banner" width="100%">
 </p>
 
 # 🌸 Iris Flower Classification using Machine Learning
@@ -134,28 +134,34 @@ Example outputs include:
 
 # 📁 Project Structure
 
-```
-Iris_Flower_Classification/
-│
-├── notebook/
-│   └── Iris_Flower_Classification.ipynb
-│
-├── model/
-│   └── iris_model.pkl
-│
-├── screenshots/
-│   ├── dataset.png
-│   ├── pairplot.png
-│   ├── heatmap.png
-│   ├── boxplot.png
-│   ├── confusion_matrix.png
-│   └── comparison.png
+```text
+OIBSIP/
 │
 ├── README.md
-├── requirements.txt
-├── LICENSE
-├── .gitignore
-└── assets/
+│
+└── Iris_Flower_Classification/
+    │
+    ├── notebook/
+    │   └── Iris_Flower_Classification.ipynb
+    │
+    ├── model/
+    │   └── iris_model.pkl
+    │
+    ├── screenshots/
+    │   ├── dataset.png
+    │   ├── pairplot.png
+    │   ├── heatmap.png
+    │   ├── boxplot.png
+    │   ├── confusion_matrix.png
+    │   └── comparison.png
+    │
+    ├── assets/
+    │   └── banner.png
+    │
+    ├── README.md
+    ├── requirements.txt
+    ├── LICENSE
+    └── .gitignore
 ```
 
 ---
@@ -165,7 +171,13 @@ Iris_Flower_Classification/
 Clone the repository
 
 ```bash
-git clone https://github.com/shyamdin-9925/Iris_Flower_Classification.git
+git clone https://github.com/shyamdin-9925/OIBSIP.git
+```
+
+Navigate to the project
+
+```bash
+cd OIBSIP/Iris_Flower_Classification
 ```
 
 Install required libraries
@@ -184,7 +196,7 @@ jupyter notebook
 
 # 📋 Requirements
 
-```
+```text
 numpy
 pandas
 matplotlib
@@ -235,7 +247,7 @@ GitHub:
 https://github.com/shyamdin-9925
 
 LinkedIn:
-https://linkedin.com/in/Shyamdin Prajapati
+https://www.linkedin.com/in/your-linkedin-username/
 
 ---
 
