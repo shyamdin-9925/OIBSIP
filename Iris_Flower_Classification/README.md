@@ -130,8 +130,6 @@ Example outputs include:
 - Classification Report
 - Model Comparison Table
 
-(Add screenshots inside the screenshots folder.)
-
 ---
 
 # 📁 Project Structure
@@ -167,7 +165,7 @@ Iris_Flower_Classification/
 Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/Iris_Flower_Classification.git
+git clone https://github.com/shyamdin-9925/Iris_Flower_Classification.git
 ```
 
 Install required libraries
