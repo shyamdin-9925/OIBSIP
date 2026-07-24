@@ -1,254 +1,100 @@
-<p align="center">
-  <img src="Iris_Flower_Classification/assets/banner.png" alt="Iris Flower Classification Banner" width="100%">
-</p>
+\# 🚀 Oasis Infobyte Data Science Internship
 
-# 🌸 Iris Flower Classification using Machine Learning
 
-![Python](https://img.shields.io/badge/Python-3.12-blue?style=for-the-badge&logo=python)
-![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-green?style=for-the-badge&logo=pandas)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-Machine%20Learning-orange?style=for-the-badge&logo=scikitlearn)
-![License](https://img.shields.io/badge/License-MIT-red?style=for-the-badge)
 
----
+This repository contains all the projects completed during the Oasis Infobyte Data Science Internship.
 
-## 📌 Project Overview
 
-This project is developed as part of the **Oasis Infobyte Data Science Internship**.
 
-The objective of this project is to classify Iris flowers into three different species using Machine Learning algorithms.
+\## 📂 Projects
 
-The three flower species are:
 
-- Setosa
-- Versicolor
-- Virginica
 
-The project demonstrates the complete Machine Learning workflow including:
+\### 🌸 Project 1 - Iris Flower Classification
 
-- Data Loading
-- Exploratory Data Analysis (EDA)
-- Data Visualization
-- Feature Selection
-- Model Training
-- Model Evaluation
-- Model Comparison
+\- Machine Learning Classification
 
----
+\- Logistic Regression
 
-# 📂 Dataset
+\- Decision Tree
 
-The Iris dataset is provided by **Scikit-Learn**.
 
-Dataset Information:
 
-- Total Samples : 150
-- Features : 4
-- Classes : 3
+📁 Folder: `Iris\_Flower\_Classification`
 
-Features:
 
-- Sepal Length
-- Sepal Width
-- Petal Length
-- Petal Width
 
-Target:
+\---
 
-- Species
 
----
 
-# 🛠 Technologies Used
+\### 📈 Project 2 - Sales Prediction
 
-- Python
-- NumPy
-- Pandas
-- Matplotlib
-- Seaborn
-- Scikit-Learn
-- Jupyter Notebook
+\- Linear Regression
 
----
+\- Business Forecasting
 
-# 📊 Exploratory Data Analysis
 
-The following analysis was performed:
 
-✔ Dataset Inspection
+📁 Folder: `Sales\_Prediction`
 
-✔ Missing Value Check
 
-✔ Statistical Summary
 
-✔ Species Distribution
+\---
 
-✔ Pair Plot
 
-✔ Box Plot
 
-✔ Correlation Heatmap
+\### 📧 Project 3 - Email Spam Detection
 
----
+\- Natural Language Processing
 
-# 🤖 Machine Learning Models
+\- Naive Bayes
 
-Two Machine Learning algorithms were implemented.
 
-### 1. Logistic Regression
 
-Accuracy:
+📁 Folder: `Email\_Spam\_Detection`
 
-**100%**
 
----
 
-### 2. Decision Tree Classifier
+\---
 
-Accuracy:
 
-**100%**
 
----
+\## 🛠 Technologies Used
 
-# 📈 Model Comparison
 
-| Model | Accuracy |
-|--------|----------|
-| Logistic Regression | 100% |
-| Decision Tree | 100% |
 
----
+\- Python
 
-# 📸 Project Output
+\- NumPy
 
-Example outputs include:
+\- Pandas
 
-- Pair Plot
-- Box Plot
-- Correlation Heatmap
-- Confusion Matrix
-- Classification Report
-- Model Comparison Table
+\- Matplotlib
 
----
+\- Seaborn
 
-# 📁 Project Structure
+\- Scikit-Learn
 
-```text
-OIBSIP/
-│
-├── README.md
-│
-└── Iris_Flower_Classification/
-    │
-    ├── notebook/
-    │   └── Iris_Flower_Classification.ipynb
-    │
-    ├── model/
-    │   └── iris_model.pkl
-    │
-    ├── screenshots/
-    │   ├── dataset.png
-    │   ├── pairplot.png
-    │   ├── heatmap.png
-    │   ├── boxplot.png
-    │   ├── confusion_matrix.png
-    │   └── comparison.png
-    │
-    ├── assets/
-    │   └── banner.png
-    │
-    ├── README.md
-    ├── requirements.txt
-    ├── LICENSE
-    └── .gitignore
-```
+\- Jupyter Notebook
 
----
 
-# 🚀 Installation
 
-Clone the repository
+\---
 
-```bash
-git clone https://github.com/shyamdin-9925/OIBSIP.git
-```
 
-Navigate to the project
 
-```bash
-cd OIBSIP/Iris_Flower_Classification
-```
+\## 👨‍💻 Author
 
-Install required libraries
 
-```bash
-pip install -r requirements.txt
-```
 
-Run Jupyter Notebook
+\*\*Shyamdin Prajapati\*\*
 
-```bash
-jupyter notebook
-```
 
----
-
-# 📋 Requirements
-
-```text
-numpy
-pandas
-matplotlib
-seaborn
-scikit-learn
-joblib
-jupyter
-```
-
----
-
-# 🎯 Results
-
-- Dataset successfully analyzed.
-- No missing values found.
-- Data visualization completed.
-- Logistic Regression achieved 100% accuracy.
-- Decision Tree achieved 100% accuracy.
-- Models compared successfully.
-
----
-
-# 📚 Learning Outcomes
-
-Through this project I learned:
-
-- Data Cleaning
-- Exploratory Data Analysis
-- Data Visualization
-- Machine Learning Classification
-- Model Evaluation
-- Confusion Matrix
-- Classification Report
-- Feature Engineering
-- Model Comparison
-
----
-
-# 👨‍💻 Author
-
-**Shyamdin Prajapati**
 
 Data Science Intern
 
-Oasis Infobyte
 
-GitHub:
-https://github.com/shyamdin-9925
 
-LinkedIn:
-https://www.linkedin.com/in/your-linkedin-username/
+GitHub: https://github.com/shyamdin-9925
 
----
-
-## ⭐ If you found this project useful, consider giving it a Star.
