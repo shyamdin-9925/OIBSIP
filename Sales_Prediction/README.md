@@ -8,17 +8,10 @@
 
 \# 📈 Sales Prediction using Machine Learning
 
-
-
-!\[Python](https://img.shields.io/badge/Python-3.12-blue?style=for-the-badge\&logo=python)
-
-!\[Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-green?style=for-the-badge\&logo=pandas)
-
-!\[Scikit Learn](https://img.shields.io/badge/Scikit--Learn-Machine%20Learning-orange?style=for-the-badge\&logo=scikitlearn)
-
-!\[License](https://img.shields.io/badge/License-MIT-red?style=for-the-badge)
-
-
+![Python](https://img.shields.io/badge/Python-3.12-blue?style=for-the-badge&logo=python)
+![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-green?style=for-the-badge&logo=pandas)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-Machine%20Learning-orange?style=for-the-badge&logo=scikitlearn)
+![License](https://img.shields.io/badge/License-MIT-red?style=for-the-badge)
 
 \---
 

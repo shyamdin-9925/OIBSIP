@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Iris_Flower_Classification/assets/banner.png" alt="Iris Flower Classification Banner" width="100%">
+  <img src="assets/banner.png" alt="Iris Flower Classification Banner" width="100%">
 </p>
 
 # 🌸 Iris Flower Classification using Machine Learning
