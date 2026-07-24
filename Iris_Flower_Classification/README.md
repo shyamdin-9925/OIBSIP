@@ -2,59 +2,63 @@
   <img src="assets/banner.png" alt="Iris Flower Classification Banner" width="100%">
 </p>
 
-# 🌸 Iris Flower Classification using Machine Learning
+<h1 align="center">🌸 Iris Flower Classification using Machine Learning</h1>
+
+<p align="center">
 
 ![Python](https://img.shields.io/badge/Python-3.12-blue?style=for-the-badge&logo=python)
 ![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-green?style=for-the-badge&logo=pandas)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-Machine%20Learning-orange?style=for-the-badge&logo=scikitlearn)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Machine%20Learning-orange?style=for-the-badge&logo=scikitlearn)
 ![License](https://img.shields.io/badge/License-MIT-red?style=for-the-badge)
+
+</p>
 
 ---
 
-## 📌 Project Overview
+# 📌 Project Overview
 
-This project is developed as part of the **Oasis Infobyte Data Science Internship**.
+This project was developed as part of the **Oasis Infobyte Data Science Internship**.
 
-The objective of this project is to classify Iris flowers into three different species using Machine Learning algorithms.
+The objective of this project is to **classify Iris flowers into three different species** using Machine Learning classification algorithms.
 
-The three flower species are:
+The project demonstrates the complete Machine Learning workflow:
 
-- Setosa
-- Versicolor
-- Virginica
-
-The project demonstrates the complete Machine Learning workflow including:
-
-- Data Loading
-- Exploratory Data Analysis (EDA)
-- Data Visualization
-- Feature Selection
-- Model Training
-- Model Evaluation
-- Model Comparison
+- 📥 Data Loading
+- 🔍 Exploratory Data Analysis (EDA)
+- 📊 Data Visualization
+- 🎯 Feature Selection
+- 🤖 Model Training
+- 📈 Model Evaluation
+- ⚖️ Model Comparison
 
 ---
 
 # 📂 Dataset
 
-The Iris dataset is provided by **Scikit-Learn**.
+The project uses the famous **Iris Dataset** provided by **Scikit-Learn**.
 
-Dataset Information:
+| Property | Value |
+|----------|-------|
+| Total Records | 150 |
+| Features | 4 |
+| Classes | 3 |
 
-- Total Samples : 150
-- Features : 4
-- Classes : 3
-
-Features:
+### Input Features
 
 - Sepal Length
 - Sepal Width
 - Petal Length
 - Petal Width
 
-Target:
+### Target Variable
 
 - Species
+
+### Flower Classes
+
+- Setosa
+- Versicolor
+- Virginica
 
 ---
 
@@ -66,6 +70,7 @@ Target:
 - Matplotlib
 - Seaborn
 - Scikit-Learn
+- Joblib
 - Jupyter Notebook
 
 ---
@@ -74,119 +79,106 @@ Target:
 
 The following analysis was performed:
 
-✔ Dataset Inspection
-
-✔ Missing Value Check
-
-✔ Statistical Summary
-
-✔ Species Distribution
-
-✔ Pair Plot
-
-✔ Box Plot
-
-✔ Correlation Heatmap
+- ✅ Dataset Inspection
+- ✅ Missing Value Analysis
+- ✅ Statistical Summary
+- ✅ Species Distribution
+- ✅ Pair Plot
+- ✅ Box Plot
+- ✅ Correlation Heatmap
 
 ---
 
 # 🤖 Machine Learning Models
 
-Two Machine Learning algorithms were implemented.
+Two Machine Learning classification algorithms were implemented.
 
-### 1. Logistic Regression
+## 1️⃣ Logistic Regression
 
-Accuracy:
-
-**100%**
+**Accuracy:** **100%**
 
 ---
 
-### 2. Decision Tree Classifier
+## 2️⃣ Decision Tree Classifier
 
-Accuracy:
-
-**100%**
+**Accuracy:** **100%**
 
 ---
 
 # 📈 Model Comparison
 
 | Model | Accuracy |
-|--------|----------|
-| Logistic Regression | 100% |
-| Decision Tree | 100% |
+|---------|---------:|
+| Logistic Regression | **100%** |
+| Decision Tree Classifier | **100%** |
 
 ---
 
 # 📸 Project Output
 
-Example outputs include:
+The notebook generates the following outputs:
 
+- Dataset Preview
 - Pair Plot
 - Box Plot
 - Correlation Heatmap
 - Confusion Matrix
 - Classification Report
-- Model Comparison Table
+- Model Comparison
 
 ---
 
 # 📁 Project Structure
 
 ```text
-OIBSIP/
+Iris_Flower_Classification/
+│
+├── notebook/
+│   └── Iris_Flower_Classification.ipynb
+│
+├── model/
+│   └── iris_model.pkl
+│
+├── screenshots/
+│   ├── dataset.png
+│   ├── pairplot.png
+│   ├── heatmap.png
+│   ├── boxplot.png
+│   ├── confusion_matrix.png
+│   └── comparison.png
+│
+├── assets/
+│   └── banner.png
 │
 ├── README.md
-│
-└── Iris_Flower_Classification/
-    │
-    ├── notebook/
-    │   └── Iris_Flower_Classification.ipynb
-    │
-    ├── model/
-    │   └── iris_model.pkl
-    │
-    ├── screenshots/
-    │   ├── dataset.png
-    │   ├── pairplot.png
-    │   ├── heatmap.png
-    │   ├── boxplot.png
-    │   ├── confusion_matrix.png
-    │   └── comparison.png
-    │
-    ├── assets/
-    │   └── banner.png
-    │
-    ├── README.md
-    ├── requirements.txt
-    ├── LICENSE
-    └── .gitignore
+├── requirements.txt
+├── LICENSE
+└── .gitignore
 ```
 
 ---
 
 # 🚀 Installation
 
-Clone the repository
+Clone the repository:
 
 ```bash
 git clone https://github.com/shyamdin-9925/OIBSIP.git
 ```
 
-Navigate to the project
+Move to the project folder:
 
 ```bash
 cd OIBSIP/Iris_Flower_Classification
 ```
 
-Install required libraries
+Install dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Run Jupyter Notebook
+Launch Jupyter Notebook:
 
 ```bash
 jupyter notebook
@@ -210,12 +202,12 @@ jupyter
 
 # 🎯 Results
 
-- Dataset successfully analyzed.
+- Successfully analyzed the Iris dataset.
 - No missing values found.
 - Data visualization completed.
-- Logistic Regression achieved 100% accuracy.
-- Decision Tree achieved 100% accuracy.
-- Models compared successfully.
+- Logistic Regression achieved **100% accuracy**.
+- Decision Tree Classifier achieved **100% accuracy**.
+- Both models performed exceptionally well.
 
 ---
 
@@ -224,13 +216,15 @@ jupyter
 Through this project I learned:
 
 - Data Cleaning
-- Exploratory Data Analysis
+- Exploratory Data Analysis (EDA)
 - Data Visualization
+- Feature Selection
 - Machine Learning Classification
+- Logistic Regression
+- Decision Tree Classification
 - Model Evaluation
 - Confusion Matrix
 - Classification Report
-- Feature Engineering
 - Model Comparison
 
 ---
@@ -239,16 +233,18 @@ Through this project I learned:
 
 **Shyamdin Prajapati**
 
-Data Science Intern
-
+**Data Science Intern**  
 Oasis Infobyte
 
-GitHub:
-https://github.com/shyamdin-9925
+### Connect with Me
 
-LinkedIn:
-https://www.linkedin.com/in/your-linkedin-username/
+- **GitHub:** https://github.com/shyamdin-9925
+- **LinkedIn:** **
 
 ---
 
-## ⭐ If you found this project useful, consider giving it a Star.
+<div align="center">
+
+### ⭐ If you found this project helpful, please consider giving it a Star!
+
+</div>

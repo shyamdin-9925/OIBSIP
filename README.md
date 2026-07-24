@@ -1,100 +1,118 @@
-\# 🚀 Oasis Infobyte Data Science Internship
+<h1 align="center">🚀 Oasis Infobyte Data Science Internship</h1>
 
+<p align="center">
+This repository contains all the Machine Learning projects completed during my <b>Oasis Infobyte Data Science Internship</b>.
+</p>
 
+---
 
-This repository contains all the projects completed during the Oasis Infobyte Data Science Internship.
+# 📂 Projects
 
+## 🌸 Project 1 — Iris Flower Classification
 
+A Machine Learning classification project that predicts the species of an Iris flower based on its features.
 
-\## 📂 Projects
+### Key Highlights
 
+- 🌼 Exploratory Data Analysis (EDA)
+- 📊 Data Visualization
+- 🤖 Logistic Regression
+- 🌳 Decision Tree Classifier
+- 📈 Model Evaluation
 
+📁 **Folder:** `Iris_Flower_Classification`
 
-\### 🌸 Project 1 - Iris Flower Classification
+---
 
-\- Machine Learning Classification
+## 📈 Project 2 — Sales Prediction
 
-\- Logistic Regression
+A Machine Learning regression project that predicts product sales using advertising expenditure.
 
-\- Decision Tree
+### Key Highlights
 
+- 📊 Exploratory Data Analysis (EDA)
+- 📉 Correlation Analysis
+- 🤖 Linear Regression
+- 📈 Sales Prediction
+- 📋 Model Evaluation
 
+📁 **Folder:** `Sales_Prediction`
 
-📁 Folder: `Iris\_Flower\_Classification`
+---
 
+## 📧 Project 3 — Email Spam Detection
 
+A Natural Language Processing (NLP) project that classifies emails as Spam or Ham.
 
-\---
+### Key Highlights
 
+- 📧 Text Preprocessing
+- 🔤 TF-IDF Vectorization
+- 🤖 Naive Bayes Classifier
+- 📊 Text Classification
 
+📁 **Folder:** `Email_Spam_Detection`
 
-\### 📈 Project 2 - Sales Prediction
+---
 
-\- Linear Regression
+# 🛠 Technologies Used
 
-\- Business Forecasting
+- Python
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- Scikit-Learn
+- Joblib
+- Jupyter Notebook
+- Git & GitHub
 
+---
 
+# 📁 Repository Structure
 
-📁 Folder: `Sales\_Prediction`
+```text
+OIBSIP/
+│
+├── README.md
+│
+├── Iris_Flower_Classification/
+│
+├── Sales_Prediction/
+│
+└── Email_Spam_Detection/
+```
 
+---
 
+# 🎯 Internship Progress
 
-\---
+| Project | Status |
+|---------|:------:|
+| 🌸 Iris Flower Classification | ✅ Completed |
+| 📈 Sales Prediction | ✅ Completed |
+| 📧 Email Spam Detection | ⏳ In Progress |
 
+---
 
+# 👨‍💻 Author
 
-\### 📧 Project 3 - Email Spam Detection
+**Shyamdin Prajapati**
 
-\- Natural Language Processing
+**Data Science Intern**  
+Oasis Infobyte
 
-\- Naive Bayes
+### Connect with Me
 
+- **GitHub:** https://github.com/shyamdin-9925
+- **LinkedIn:** **
 
+---
 
-📁 Folder: `Email\_Spam\_Detection`
+<div align="center">
 
+### ⭐ If you like this repository, please consider giving it a Star!
 
+**Thank you for visiting! 😊**
 
-\---
-
-
-
-\## 🛠 Technologies Used
-
-
-
-\- Python
-
-\- NumPy
-
-\- Pandas
-
-\- Matplotlib
-
-\- Seaborn
-
-\- Scikit-Learn
-
-\- Jupyter Notebook
-
-
-
-\---
-
-
-
-\## 👨‍💻 Author
-
-
-
-\*\*Shyamdin Prajapati\*\*
-
-
-
-Data Science Intern
-
-
-
-GitHub: https://github.com/shyamdin-9925
-
+</div>

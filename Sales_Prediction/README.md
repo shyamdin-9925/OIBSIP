@@ -1,459 +1,238 @@
 <p align="center">
-
-&#x20; <img src="assets/banner.png" alt="Sales Prediction Banner" width="100%">
-
+  <img src="assets/banner.png" alt="Sales Prediction Banner" width="100%">
 </p>
 
+<h1 align="center">📈 Sales Prediction using Machine Learning</h1>
 
-
-\# 📈 Sales Prediction using Machine Learning
+<p align="center">
 
 ![Python](https://img.shields.io/badge/Python-3.12-blue?style=for-the-badge&logo=python)
 ![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-green?style=for-the-badge&logo=pandas)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-Machine%20Learning-orange?style=for-the-badge&logo=scikitlearn)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Machine%20Learning-orange?style=for-the-badge&logo=scikitlearn)
 ![License](https://img.shields.io/badge/License-MIT-red?style=for-the-badge)
 
-\---
+</p>
 
+---
 
+# 📌 Project Overview
 
-\# 📌 Project Overview
+This project was developed as part of the **Oasis Infobyte Data Science Internship**.
 
+The objective of this project is to **predict product sales based on advertising expenditure** using **Linear Regression**, one of the most widely used Machine Learning regression algorithms.
 
+The project covers the complete Machine Learning workflow:
 
-This project was developed as part of the \*\*Oasis Infobyte Data Science Internship\*\*.
+- 📥 Data Loading
+- 🔍 Exploratory Data Analysis (EDA)
+- 📊 Data Visualization
+- 🧹 Data Preparation
+- 🤖 Model Training
+- 📈 Prediction
+- 📋 Model Evaluation
 
+---
 
+# 📂 Dataset
 
-The objective is to predict product sales based on advertising expenditure using Machine Learning.
+The project uses the **Advertising Dataset**.
 
+| Property | Value |
+|----------|-------|
+| Total Records | 200 |
+| Features | 3 |
+| Target | Sales |
 
+### Input Features
 
-The project demonstrates the complete Regression workflow including:
+- TV Advertising Budget
+- Radio Advertising Budget
+- Newspaper Advertising Budget
 
+### Target Variable
 
+- Sales
 
-\- Data Loading
+---
 
-\- Exploratory Data Analysis (EDA)
+# 🛠 Technologies Used
 
-\- Data Visualization
+- Python
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- Scikit-Learn
+- Joblib
+- Jupyter Notebook
 
-\- Data Preparation
+---
 
-\- Linear Regression
-
-\- Model Evaluation
-
-\- Prediction
-
-
-
-\---
-
-
-
-\# 📂 Dataset
-
-
-
-The Advertising dataset contains advertising budgets and corresponding sales.
-
-
-
-Dataset Information:
-
-
-
-\- Total Samples: \*\*200\*\*
-
-\- Features: \*\*3\*\*
-
-\- Target: \*\*Sales\*\*
-
-
-
-Features:
-
-
-
-\- TV Advertising Budget
-
-\- Radio Advertising Budget
-
-\- Newspaper Advertising Budget
-
-
-
-Target:
-
-
-
-\- Sales
-
-
-
-\---
-
-
-
-\# 🛠 Technologies Used
-
-
-
-\- Python
-
-\- NumPy
-
-\- Pandas
-
-\- Matplotlib
-
-\- Seaborn
-
-\- Scikit-Learn
-
-\- Joblib
-
-\- Jupyter Notebook
-
-
-
-\---
-
-
-
-\# 📊 Exploratory Data Analysis
-
-
+# 📊 Exploratory Data Analysis
 
 The following analysis was performed:
 
+- ✅ Dataset Inspection
+- ✅ Missing Value Analysis
+- ✅ Statistical Summary
+- ✅ Correlation Analysis
+- ✅ Scatter Plot
+- ✅ Heatmap
 
+---
 
-✔ Dataset Inspection
+# 🤖 Machine Learning Model
 
+### Linear Regression
 
+The dataset was trained using the **Linear Regression** algorithm to predict product sales.
 
-✔ Missing Value Check
+---
 
+# 📈 Model Performance
 
-
-✔ Statistical Summary
-
-
-
-✔ Correlation Analysis
-
-
-
-✔ Scatter Plot
-
-
-
-✔ Heatmap
-
-
-
-\---
-
-
-
-\# 🤖 Machine Learning Model
-
-
-
-\### Linear Regression
-
-
-
-Performance Metrics:
-
-
-
-| Metric | Value |
-
+| Metric | Score |
 |---------|-------|
+| MAE | **1.27** |
+| MSE | **2.91** |
+| RMSE | **1.71** |
+| R² Score | **90.59%** |
 
-| MAE | \*\*1.27\*\* |
+### Conclusion
 
-| MSE | \*\*2.91\*\* |
+The model achieved an **R² Score of 90.59%**, indicating excellent prediction accuracy.
 
-| RMSE | \*\*1.71\*\* |
+---
 
-| R² Score | \*\*90.59%\*\* |
+# 📸 Output
 
+The notebook generates the following outputs:
 
+- Dataset Preview
+- Correlation Heatmap
+- Scatter Plot
+- Actual vs Predicted Graph
+- Prediction Table
+- Performance Metrics
 
-\---
+---
 
-
-
-\# 📈 Model Performance
-
-
-
-The model achieved an \*\*R² Score of 90.59%\*\*, indicating excellent predictive performance.
-
-
-
-\---
-
-
-
-\# 📸 Project Output
-
-
-
-Example outputs include:
-
-
-
-\- Correlation Heatmap
-
-\- Scatter Plot
-
-\- Actual vs Predicted Plot
-
-\- Performance Metrics
-
-\- Prediction Results
-
-
-
-\---
-
-
-
-\# 📁 Project Structure
-
-
+# 📁 Project Structure
 
 ```text
-
-Sales\_Prediction/
-
+Sales_Prediction/
 │
-
 ├── notebook/
-
-│   └── Sales\_Prediction.ipynb
-
+│   └── Sales_Prediction.ipynb
 │
-
 ├── model/
-
-│   └── sales\_prediction\_model.pkl
-
+│   └── sales_prediction_model.pkl
 │
-
 ├── screenshots/
-
 │   ├── dataset.png
-
 │   ├── heatmap.png
-
 │   ├── scatterplot.png
-
-│   ├── actual\_vs\_predicted.png
-
+│   ├── actual_vs_predicted.png
 │   └── metrics.png
-
 │
-
 ├── assets/
-
 │   └── banner.png
-
 │
-
 ├── README.md
-
 ├── requirements.txt
-
 ├── LICENSE
-
 └── .gitignore
-
 ```
 
+---
 
+# 🚀 Installation
 
-\---
-
-
-
-\# 🚀 Installation
-
-
-
-Clone the repository
-
-
+Clone the repository:
 
 ```bash
-
 git clone https://github.com/shyamdin-9925/OIBSIP.git
-
 ```
 
-
-
-Navigate to the project
-
-
+Move to the project folder:
 
 ```bash
-
-cd OIBSIP/Sales\_Prediction
-
+cd OIBSIP/Sales_Prediction
 ```
 
-
-
-Install required libraries
-
-
+Install dependencies:
 
 ```bash
-
 pip install -r requirements.txt
-
 ```
 
-
-
-Run Jupyter Notebook
-
-
+Launch Jupyter Notebook:
 
 ```bash
-
 jupyter notebook
-
 ```
 
+---
 
-
-\---
-
-
-
-\# 📋 Requirements
-
-
+# 📋 Requirements
 
 ```text
-
 numpy
-
 pandas
-
 matplotlib
-
 seaborn
-
 scikit-learn
-
 joblib
-
 jupyter
-
 ```
 
+---
 
+# 🎯 Results
 
-\---
+- Successfully analyzed the dataset.
+- No missing values found.
+- Data visualization completed.
+- Linear Regression model trained successfully.
+- Achieved **90.59% R² Score**.
+- Predicted sales with high accuracy.
 
+---
 
-
-\# 🎯 Results
-
-
-
-\- Successfully analyzed the advertising dataset.
-
-\- No missing values were found.
-
-\- Correlation analysis completed.
-
-\- Linear Regression model trained successfully.
-
-\- R² Score of \*\*90.59%\*\* achieved.
-
-\- Model accurately predicts product sales.
-
-
-
-\---
-
-
-
-\# 📚 Learning Outcomes
-
-
+# 📚 Learning Outcomes
 
 Through this project I learned:
 
+- Regression Analysis
+- Linear Regression
+- Data Visualization
+- Correlation Analysis
+- Feature Selection
+- Model Evaluation
+- MAE
+- MSE
+- RMSE
+- R² Score
+- Business Forecasting
 
+---
 
-\- Regression Analysis
+# 👨‍💻 Author
 
-\- Linear Regression
+**Shyamdin Prajapati**
 
-\- Data Visualization
-
-\- Correlation Analysis
-
-\- Model Evaluation
-
-\- MAE
-
-\- MSE
-
-\- RMSE
-
-\- R² Score
-
-\- Business Forecasting
-
-
-
-\---
-
-
-
-\# 👨‍💻 Author
-
-
-
-\*\*Shyamdin Prajapati\*\*
-
-
-
-Data Science Intern
-
-
-
+**Data Science Intern**  
 Oasis Infobyte
 
+### Connect with Me
 
+- GitHub: https://github.com/shyamdin-9925
+- LinkedIn: **
 
-GitHub:
+---
 
-https://github.com/shyamdin-9925
+<div align="center">
 
+### ⭐ If you found this project helpful, please consider giving it a Star!
 
-
-LinkedIn:
-
-https://www.linkedin.com/in/your-linkedin-profile/
-
-
-
-\---
-
-
-
-\## ⭐ If you found this project useful, consider giving it a Star.
-
+</div>
