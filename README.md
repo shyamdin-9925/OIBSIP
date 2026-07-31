@@ -20,7 +20,7 @@ A Machine Learning classification project that predicts the species of an Iris f
 - 🌳 Decision Tree Classifier
 - 📈 Model Evaluation
 
-📁 **Folder:** `Iris_Flower_Classification`
+📁 **Folder:** `DataScience-Task1-IrisFlowerClassification`
 
 ---
 
@@ -36,7 +36,7 @@ A Machine Learning regression project that predicts product sales using advertis
 - 📈 Sales Prediction
 - 📋 Model Evaluation
 
-📁 **Folder:** `Sales_Prediction`
+📁 **Folder:** `DataScience-Task2-SalesPrediction`
 
 ---
 
@@ -51,7 +51,7 @@ A Natural Language Processing (NLP) project that classifies emails as Spam or Ha
 - 🤖 Naive Bayes Classifier
 - 📊 Text Classification
 
-📁 **Folder:** `Email_Spam_Detection`
+📁 **Folder:** `DataScience-Task3-EmailSpamDetection`
 
 ---
 
@@ -65,7 +65,8 @@ A Natural Language Processing (NLP) project that classifies emails as Spam or Ha
 - Scikit-Learn
 - Joblib
 - Jupyter Notebook
-- Git & GitHub
+- Git
+- GitHub
 
 ---
 
@@ -76,11 +77,11 @@ OIBSIP/
 │
 ├── README.md
 │
-├── Iris_Flower_Classification/
+├── DataScience-Task1-IrisFlowerClassification/
 │
-├── Sales_Prediction/
+├── DataScience-Task2-SalesPrediction/
 │
-└── Email_Spam_Detection/
+└── DataScience-Task3-EmailSpamDetection/
 ```
 
 ---
@@ -95,6 +96,30 @@ OIBSIP/
 
 ---
 
+# 📌 Repository Features
+
+✔ Professional Folder Structure
+
+✔ Well Documented README Files
+
+✔ Clean and Organized Source Code
+
+✔ Machine Learning Models
+
+✔ Model Evaluation
+
+✔ Saved Trained Models
+
+✔ Screenshots of Outputs
+
+✔ Requirements File
+
+✔ MIT License
+
+✔ Git Version Control
+
+---
+
 # 👨‍💻 Author
 
 **Shyamdin Prajapati**
@@ -102,10 +127,10 @@ OIBSIP/
 **Data Science Intern**  
 Oasis Infobyte
 
-### Connect with Me
+### 🌐 Connect with Me
 
 - **GitHub:** https://github.com/shyamdin-9925
-- **LinkedIn:** **
+- **LinkedIn:** https://www.linkedin.com/in/shyamdin-prajapati-41bbb62b5
 
 ---
 

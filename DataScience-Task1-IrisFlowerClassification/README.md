@@ -131,7 +131,7 @@ The notebook generates the following outputs:
 # 📁 Project Structure
 
 ```text
-Iris_Flower_Classification/
+DataScience-Task1-IrisFlowerClassification/
 │
 ├── notebook/
 │   └── Iris_Flower_Classification.ipynb
@@ -169,10 +169,10 @@ git clone https://github.com/shyamdin-9925/OIBSIP.git
 Move to the project folder:
 
 ```bash
-cd OIBSIP/Iris_Flower_Classification
+cd OIBSIP/DataScience-Task1-IrisFlowerClassification
 ```
 
-Install dependencies:
+Install the required libraries:
 
 ```bash
 pip install -r requirements.txt
@@ -236,15 +236,17 @@ Through this project I learned:
 **Data Science Intern**  
 Oasis Infobyte
 
-### Connect with Me
+### 🌐 Connect with Me
 
 - **GitHub:** https://github.com/shyamdin-9925
-- **LinkedIn:** **
+- **LinkedIn:** https://www.linkedin.com/in/shyamdin-prajapati-41bbb62b5
 
 ---
 
 <div align="center">
 
 ### ⭐ If you found this project helpful, please consider giving it a Star!
+
+**Thank you for visiting! 😊**
 
 </div>

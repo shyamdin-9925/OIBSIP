@@ -21,14 +21,14 @@ This project was developed as part of the **Oasis Infobyte Data Science Internsh
 
 The objective of this project is to **predict product sales based on advertising expenditure** using **Linear Regression**, one of the most widely used Machine Learning regression algorithms.
 
-The project covers the complete Machine Learning workflow:
+The project demonstrates the complete Machine Learning workflow:
 
 - 📥 Data Loading
 - 🔍 Exploratory Data Analysis (EDA)
 - 📊 Data Visualization
 - 🧹 Data Preparation
 - 🤖 Model Training
-- 📈 Prediction
+- 📈 Sales Prediction
 - 📋 Model Evaluation
 
 ---
@@ -83,7 +83,7 @@ The following analysis was performed:
 
 # 🤖 Machine Learning Model
 
-### Linear Regression
+## 📈 Linear Regression
 
 The dataset was trained using the **Linear Regression** algorithm to predict product sales.
 
@@ -92,19 +92,19 @@ The dataset was trained using the **Linear Regression** algorithm to predict pro
 # 📈 Model Performance
 
 | Metric | Score |
-|---------|-------|
+|---------|-------:|
 | MAE | **1.27** |
 | MSE | **2.91** |
 | RMSE | **1.71** |
 | R² Score | **90.59%** |
 
-### Conclusion
+### 📌 Conclusion
 
-The model achieved an **R² Score of 90.59%**, indicating excellent prediction accuracy.
+The model achieved an **R² Score of 90.59%**, indicating excellent predictive performance.
 
 ---
 
-# 📸 Output
+# 📸 Project Output
 
 The notebook generates the following outputs:
 
@@ -120,7 +120,7 @@ The notebook generates the following outputs:
 # 📁 Project Structure
 
 ```text
-Sales_Prediction/
+DataScience-Task2-SalesPrediction/
 │
 ├── notebook/
 │   └── Sales_Prediction.ipynb
@@ -157,10 +157,10 @@ git clone https://github.com/shyamdin-9925/OIBSIP.git
 Move to the project folder:
 
 ```bash
-cd OIBSIP/Sales_Prediction
+cd OIBSIP/DataScience-Task2-SalesPrediction
 ```
 
-Install dependencies:
+Install the required libraries:
 
 ```bash
 pip install -r requirements.txt
@@ -190,12 +190,12 @@ jupyter
 
 # 🎯 Results
 
-- Successfully analyzed the dataset.
+- Successfully analyzed the Advertising dataset.
 - No missing values found.
 - Data visualization completed.
 - Linear Regression model trained successfully.
-- Achieved **90.59% R² Score**.
-- Predicted sales with high accuracy.
+- Achieved an **R² Score of 90.59%**.
+- Predicted product sales with high accuracy.
 
 ---
 
@@ -209,9 +209,9 @@ Through this project I learned:
 - Correlation Analysis
 - Feature Selection
 - Model Evaluation
-- MAE
-- MSE
-- RMSE
+- Mean Absolute Error (MAE)
+- Mean Squared Error (MSE)
+- Root Mean Squared Error (RMSE)
 - R² Score
 - Business Forecasting
 
@@ -224,15 +224,17 @@ Through this project I learned:
 **Data Science Intern**  
 Oasis Infobyte
 
-### Connect with Me
+### 🌐 Connect with Me
 
-- GitHub: https://github.com/shyamdin-9925
-- LinkedIn: **
+- **GitHub:** https://github.com/shyamdin-9925
+- **LinkedIn:** https://www.linkedin.com/in/shyamdin-prajapati-41bbb62b5
 
 ---
 
 <div align="center">
 
 ### ⭐ If you found this project helpful, please consider giving it a Star!
+
+**Thank you for visiting! 😊**
 
 </div>
