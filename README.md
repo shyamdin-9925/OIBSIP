@@ -42,14 +42,16 @@ A Machine Learning regression project that predicts product sales using advertis
 
 ## 📧 Project 3 — Email Spam Detection
 
-A Natural Language Processing (NLP) project that classifies emails as Spam or Ham.
+A Natural Language Processing (NLP) project that classifies SMS messages as **Spam** or **Ham** using Machine Learning.
 
 ### Key Highlights
 
 - 📧 Text Preprocessing
 - 🔤 TF-IDF Vectorization
-- 🤖 Naive Bayes Classifier
-- 📊 Text Classification
+- 🤖 Multinomial Naive Bayes Classifier
+- 📊 Exploratory Data Analysis (EDA)
+- 📈 Model Evaluation
+- 📬 Spam Prediction
 
 📁 **Folder:** `DataScience-Task3-EmailSpamDetection`
 
@@ -92,7 +94,7 @@ OIBSIP/
 |---------|:------:|
 | 🌸 Iris Flower Classification | ✅ Completed |
 | 📈 Sales Prediction | ✅ Completed |
-| 📧 Email Spam Detection | ⏳ In Progress |
+| 📧 Email Spam Detection | ✅ Completed |
 
 ---
 
@@ -100,11 +102,15 @@ OIBSIP/
 
 ✔ Professional Folder Structure
 
-✔ Well Documented README Files
+✔ Well-Documented README Files
 
 ✔ Clean and Organized Source Code
 
-✔ Machine Learning Models
+✔ Exploratory Data Analysis (EDA)
+
+✔ Data Visualization
+
+✔ Machine Learning & NLP Models
 
 ✔ Model Evaluation
 
